@@ -9,6 +9,7 @@ return (
                     <h5 className="card-title">{props.title}</h5>
                     {/* <p className="card-text">{props.body}</p> */}
                     <p className="card-text">{props.body}</p>
+                    {/* <div className="d-flex justify-content-between m-2"> */}
                     <div className="d-flex justify-content-between m-2">
                     <button type="button" className="btn btn-primary" onClick={props.handleEdit}>
                         Edit</button>
